@@ -1,0 +1,74 @@
+{
+  "entities": [
+    {
+      "id": "player",
+      "x": 48,
+      "y": 128,
+      "body": "dynamic",
+      "tag": "player",
+      "script": "player",
+      "collides": [
+        "ground"
+      ],
+      "w": 24,
+      "h": 32,
+      "color": "#0000ff"
+    },
+    {
+      "id": "coin1",
+      "x": 100,
+      "y": 100,
+      "tag": "coin",
+      "body": "none",
+      "color": "#ffdd00",
+      "w": 16,
+      "h": 16
+    },
+    {
+      "id": "coin2",
+      "x": 140,
+      "y": 100,
+      "tag": "coin",
+      "body": "none",
+      "color": "#ffdd00",
+      "w": 16,
+      "h": 16
+    },
+    {
+      "id": "coin3",
+      "x": 180,
+      "y": 100,
+      "tag": "coin",
+      "body": "none",
+      "color": "#ffdd00",
+      "w": 16,
+      "h": 16
+    }
+  ],
+  "tiles": [
+    "          ",
+    "          ",
+    "          ",
+    "          ",
+    "##########"
+  ],
+  "legend": {
+    "#": {
+      "tag": "ground",
+      "color": "#654321"
+    },
+    "P": {
+      "id": "player",
+      "body": "dynamic",
+      "script": "player",
+      "collides": [
+        "ground"
+      ]
+    },
+    "C": {
+      "tag": "coin",
+      "body": "none",
+      "color": "#ffdd00"
+    }
+  }
+}

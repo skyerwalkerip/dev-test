@@ -1,0 +1,7 @@
+{
+  "title": "Untitled game",
+  "width": 800,
+  "height": 450,
+  "gravity": 900,
+  "startScene": "level1"
+}

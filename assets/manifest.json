@@ -1,0 +1,13 @@
+{
+  "version": 1,
+  "assets": [
+    {
+      "path": "assets/games/dev-test/",
+      "type": "web-game",
+      "plugin": "game-builder",
+      "title": "Untitled game",
+      "entry": "index.html",
+      "updatedAt": "2026-12-08T08:58:00.895Z"
+    }
+  ]
+}

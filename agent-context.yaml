@@ -1,0 +1,9 @@
+# Where agents find this project's context. MCP Connector reads these paths for every
+# memory, skills, todo and log tool, and writes AGENTS.md from them. Folders end with /.
+version: 1
+paths:
+  agents: AGENTS.md
+  todo: TODO.md
+  memory: MEMORY/
+  skills: SKILLS/
+  logs: LOGS/

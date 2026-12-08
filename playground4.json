@@ -1,0 +1,14 @@
+{
+  "version": 1,
+  "plugins": [
+    {
+      "id": "game-builder",
+      "version": "1.0.0"
+    }
+  ],
+  "mainStage": "home",
+  "layout": {
+    "split": "game-builder"
+  },
+  "model": "openai/gpt-4.1-mini"
+}
